@@ -22,6 +22,16 @@ a {text-decoration:none}
 .topnav {position:sticky;top:0;z-index:60;background:#faf9f6ed;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
 .topnav-in,.brand,.navlinks {display:flex;align-items:center}
 .topnav-in {height:64px;justify-content:space-between}
+.brand-pair {display:flex;align-items:center;gap:16px}
+.teleai-logo {display:flex;align-items:center;gap:10px}
+.teleai-logo::before {content:"";width:1px;height:22px;background:var(--border-strong)}
+.teleai-logo img {width:auto;height:32px}
+@media(max-width:760px){
+  .brand-pair {gap:12px}
+  .teleai-logo {gap:8px}
+  .teleai-logo::before {height:19px}
+  .teleai-logo img {height:27px}
+}
 .brand {gap:11px;font-size:22px;letter-spacing:-.055em;font-weight:700}
 .brand-dot {width:21px;height:21px;background:linear-gradient(90deg,#df7450 24%,transparent 24% 36%,#cc5231 36% 62%,transparent 62% 74%,#aa3518 74%);transform:skewX(-17deg);clip-path:polygon(0 34%,32% 34%,32% 17%,68% 17%,68% 0,100% 0,100% 66%,68% 66%,68% 83%,32% 83%,32% 100%,0 100%)}
 .navlinks {gap:clamp(15px,2.3vw,34px);font-size:14px;font-weight:500;color:var(--ink-2)}
